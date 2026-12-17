@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Personal Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+    <style>
+        h2 {
+            text-align: center;
+            font-size: 30px;
+            color: #ca3f80;
+        }
+
+        form {
+            width: 50%;
+            margin: 0 auto;
+            padding: 20px;
+            border: 1px solid #531145;
+            border-radius: 5px;
+            background-color: #a78da8;
+        }
+
+        .terms {
+            display: flex;
+            align-items: center;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="header-container">
+        <h1 id="site-name">WHITNEY NGUSYE</h1>
+
+        <nav class="main-link">
+
+            <ul class="nav-menu">
+                <li><a href="index.html">COVER</a></li>
+                <li><a href="home.html">HOME</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+
+        </nav>
+        </div>  
+    </header>
+    <main>
+        <section>
+            <h2> Connect with me</h2>
+            <p>
+            <form action="mailto:whitneytito11@gmail.com" method="post" enctype="text/plain>" <label for="name">Full
+                Name:</label>
+                <input type="text" name="name" id="name" placeholder="Enter your name" required
+                    style="background-color: #f9f9f9; border: 1px solid #cf54cf; ">
+                
+
+                    <label for="email">Email:</label>
+                    <input type="email" name="email" id="email" placeholder="Enter your email" required
+                        style="background-color: #f9f9f9; border: 1px solid #cf54cf; "><br><br>
+            
+                <p>
+
+                    <label for="Subject">Choose a subject:</label><br>
+                <select id="Subject"  name= "Subject" placeholder="Select subject"><br>
+                         <option value="general">General Inquiry</option>
+                        <option value="Personal">personal</option>
+                        <option value="feedback">feedback</option>
+                        <option value="Collaboration">Collaboration</option>
+                </p>
+                <p>
+                    <label for="message">Message:</label><br>
+                    <input id="message" name="Message" rows="4" placeholder="write your message here"
+                        style="background-color: #f9f9f9; border: 1px solid #cf54cf; "><br>
+
+                </p>
+
+
+                <p><button type="submit">SEND</button></p>
+                <p><button type="reset">Clear</button></p>
+
+                <p>
+                <div class="terms">
+                    <input type="checkbox" id="terms" name="terms" required>
+                    <label for="terms">I agree to the terms and conditions</label>
+                </div>
+                </p>
+            </form>
+        </section>
+
+        <section>
+            <p>
+            <address>
+
+                <a href="whitneytito11@gmail.com">whitneytito11@gmail.com</a><br>
+                Location: Nairobi,Kenya<br>
+                Phone number:+254729279376
+
+
+            </address>
+            </p>
+        </section>
+
+        <script src="https://unpkg.com/ionicons@5.4.0/dist/ionicons.js"></script>
+        <nav>
+            <div class="Icons">
+                <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
+                <a href="#"><ion-icon name="logo-Twitter"></ion-icon></a>
+                <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+                <a href="#"><ion-icon name="logo-snapchat"></ion-icon></a>
+                <a href="#"><ion-icon name="logo-google"></ion-icon></a>
+                <a href="#"><ion-icon name="logo-skype"></ion-icon></a>
+            </div>
+        </nav>
+        <footer>
+            <p>&copy; 2026 Whitney. All rights reserved.</p>
+        </footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        </section>
+
+
+    </main>
