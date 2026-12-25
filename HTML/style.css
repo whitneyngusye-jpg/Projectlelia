@@ -1,3 +1,32 @@
+:root{--lav:#b5a1c9;--plum:#4a1259;--violet:#8a1c9c;--orchid:#b44fd0;--mist:#f4ecf8;--card:#e2cde8;--ink:#2a0a33}
+*{box-sizing:border-box;margin:0;padding:0}
+
+.html{scroll-behavior:smooth}
+
+
+
+nav{
+    margin-top:.4rem
+}
+nav a{
+    margin-right:1.6rem;
+    font-weight:700;
+    font-size:1.05rem;
+    color:var(--violet);
+    text-decoration:none
+}
+nav a { 
+    
+text-decoration: none;
+ }
+nav a:hover, nav a.on {
+    
+     color: var(--plum);
+
+}
+
+nav a:hover { border-bottom: 2px solid var(--plum); }
+
 .main-link {
     display: flex;
     justify-content: center;
@@ -37,38 +66,6 @@
     color: #b93ab9;
     font-weight: bold;
 }
-.main-link ul li a:hover {
-    color: #80bb33;
-    text-decoration: underline;
-}
-
-body {
-    font-family: Arial, sans-serif;
-    margin: 0;
-    padding: 0;
-    background-color: #F5EFF9;
-    background-size: cover;
-}
-
-h1 {
-    text-align: center;
-    font-size: 40px;
-    color: #662552;
-    font-family: 'Courier New', Courier, monospace;
-
-}
-
-.header-brand {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin-top: 20px;
-}
-
-.header-icon {
-    margin-left: 10px;
-}
-
 
 .site-name {
     font-size: 40px;
@@ -76,13 +73,9 @@ h1 {
     font-family: 'Courier New', Courier, monospace;
     justify-content: center;
 }
-.nav-menu :hover {
-    color: #80bb33;
-    text-decoration: underline;
-}
 
-  .header-container {
-    background-color: #9e85afb4;
-    padding: 20px;
-    text-align: center;
-  } 
+
+
+
+
+

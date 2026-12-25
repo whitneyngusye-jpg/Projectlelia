@@ -3,30 +3,133 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PORTFOLIO!!</title>
+    <title>Home|Whitney Ngusye</title>
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Fraunces:wght@600;800&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
 
-    <link rel="stylesheet" href="style.css">
-</head>
+        <style>
+
+header{
+    background:var(--lav);
+    padding: 1rem 1.5rem;   
+    text-align:left
+}
+.logo{
+    display:block;
+    font-size:1.5rem;
+    font-weight:800;
+    text-decoration:none
+}
+        h1  {
+    font-size:clamp(2.2rem,5vw,3.6rem)
+
+}
+
+h1,.logo{
+  font-family:'Fraunces',Georgia,serif;
+  color:var(--plum)
+}
+
+.cover 
+    {flex:1;
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+        justify-content:center;
+        text-align:center;
+        padding: 250px;
+        text-size-adjust: var(--plum);
+    }
+
+   body{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    background:var(--mist);
+    color:var(--ink);
+    font-family:'DM Sans',Arial,sans-serif;
+}
+
+h1,.typing {
+  display: inline-block;
+  overflow: hidden;
+  white-space: nowrap;
+  width: 25ch;                              
+  border-right: 3px solid #b44fd0;          
+  animation:
+    typing 3s steps(25) 1 forwards,
+    blink 0.8s step-end infinite;
+}
+
+@keyframes typing {
+  from { width: 0; }
+  to   { width: 25ch; }
+}
+
+@keyframes blink {
+  50% { border-color: transparent; }
+}
+
+.enter-btn{
+ margin-top:1.6rem;
+ padding:.8rem 1.8rem;
+ border-radius:2rem;
+ background:var(--plum);
+ color:#fff;
+ font-weight:700;
+ text-decoration:none
+
+}
+.enter-btn:hover{
+  
+  background:var(--orchid)
+} 
+
+footer{
+  background:var(--plum);
+  color:var(--lav);
+  text-align:center;
+  padding:1.2rem 5%;
+  font-size:.9rem
+}
+
+footer a{
+  
+  color:#fff;
+  margin:0 .7rem;
+  text-decoration:none
+}
+footer a:hover{
+  text-decoration:underline
+}
+@media(prefers-reduced-motion:reduce){.typing{animation:none}}
+
+</style>
+         </head>
+       <header>
+  <div class="logo">
+   <a href="home.html" style="text-decoration: none;color: var(--plum);">Whitney Ngusye</a>
+    <nav>
+      <a class="on" href="home.html" style="color:var(--violet)" hover color="(var--plum)">Home</a>
+        <a href="about.html">About</a>
+        <a href="work.html">Work</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</header>
 <body>
-    <div class="circle circle-1"></div>
-  <div class="circle circle-2"></div>
-  <div class="dot dot-1"></div>
-  <div class="dot dot-2"></div>
+    
 
   <main class="cover">
-    <p class="year">Portfolio 2026</p>
-    <h1>PORTFOLIO!!</h1>
+    <h1 class="typing">Welcome to my Portfolio!!</h1>
     <div class="divider"></div>
-    <p class="role">IT Professional &middot; Baker &middot; Creative</p>
-    <a href="index.html" class="enter-btn">Enter my portfolio</a>
+    <p class="role">Software Engineer &middot; Network Adminstrator &middot; IT Personnel &middot; Baker</p>
+     <a href="home.html" class="enter-btn">Enter my portfolio</a>
+     </main>
 
-    <nav class="cover-nav">
-        <a href="index.html">COVER</a>
-      <a href="home.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="contact.html">Contact</a>
-    </nav>
-  </main>
     
 </body>
+<footer><p>&copy; 2026 Whitney Ngusye. Open for client projects.</p><p><a href="https://github.com/">GitHub</a><a href="https://linkedin.com/">LinkedIn</a><a href="https://mail.google.com/mail/?view=cm&to=whitneytito11@gmail.com&su=Portfolio%20enquiry" target="_blank" rel="noopener">Email</a></p></footer>
+<script src="script.js"></script>
 </html>
+
