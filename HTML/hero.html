@@ -25,11 +25,68 @@ header{
     font-size:clamp(2.2rem,5vw,3.6rem)
 
 }
+.photo, .ph{
+  width:150px;
+  height:150px;
+  border-radius:50%;
+  border:5px solid var(--plum);
+  background:var(--card);
+  object-fit:cover;
+  display:grid;
+  place-items:center;
+  color:var(--violet);
+  font:800 2.4rem 'Fraunces',serif
+}
 
 h1,.logo{
   font-family:'Fraunces',Georgia,serif;
   color:var(--plum)
 }
+
+.shape{
+  position:fixed;
+  border-radius:50%;
+  z-index:0;
+  animation:float 9s ease-in-out infinite
+}
+.s1{
+  width:220px;
+  height:220px;
+  background:var(--lav);
+  opacity:.45;
+  top: 80px;
+  left:-40px
+}
+.s2{
+  width:150px;
+  height:150px;
+  background:var(--orchid);
+  opacity:.22;
+  top:160px;
+  right:-40px;
+  animation-delay:-3s
+}
+.s3{
+  width:90px;
+  height:90px;
+  background:var(--violet);
+  opacity:.18;
+  bottom:110px;
+  left:22%;
+  animation-delay:-5s
+}
+.s4{
+  width:130px;
+  height:130px;
+  background:var(--lav);
+  opacity:.5;
+  bottom:130px;
+  right:16%;
+  animation-delay:-7s
+}
+@keyframes float{50%{transform:translateY(-28px)}}
+
+
 
 .cover 
     {flex:1;
@@ -71,20 +128,38 @@ h1,.typing {
   50% { border-color: transparent; }
 }
 
-.enter-btn{
- margin-top:1.6rem;
- padding:.8rem 1.8rem;
- border-radius:2rem;
- background:var(--plum);
- color:#fff;
- font-weight:700;
- text-decoration:none
-
+ .btns1{
+  display:flex;
+  flex-wrap:wrap;
+  gap:3rem;
+  justify-content:center;
+  align-items:center;
+  margin-top:1.6rem;
+  background:none;
+  padding:0
 }
+.enter-btn{
+  display:inline-block;
+  padding:.8rem 1.8rem;
+  border-radius:2rem;
+  border:2px solid var(--plum);
+  background:var(--plum);
+  color:#fff;
+  font-weight:700;
+  text-decoration:none
+}
+.enter-btn:hover{
+  background:var(--orchid);
+  border-color:var(--orchid)
+}
+
+
 .enter-btn:hover{
   
   background:var(--orchid)
 } 
+
+
 
 footer{
   background:var(--plum);
@@ -107,24 +182,30 @@ footer a:hover{
 
 </style>
          </head>
-       <header>
+         <body>
+          <div class="shape s1"></div><div class="shape s2"></div><div class="shape s3"></div><div class="shape s4"></div>
+<header>
   <div class="logo">
    <a href="home.html" style="text-decoration: none;color: var(--plum);">Whitney Ngusye</a>
     <nav>
-      <a class="on" href="home.html" style="color:var(--violet)" hover color="(var--plum)">Home</a>
+      <a class="on" href="hero.html" style="color:var(--violet)">Home</a>
         <a href="about.html">About</a>
         <a href="work.html">Work</a>
         <a href="contact.html">Contact</a>
     </div>
 </header>
-<body>
+
     
 
   <main class="cover">
-    <h1 class="typing">Welcome to my Portfolio!!</h1>
+    <div class="photo" id="ph">WN</div>
+<h1 class="typing">Welcome to my Portfolio!!</h1>
     <div class="divider"></div>
     <p class="role">Software Engineer &middot; Network Adminstrator &middot; IT Personnel &middot; Baker</p>
-     <a href="home.html" class="enter-btn">Enter my portfolio</a>
+    <div class="btns1">
+     <a href="about.html" class="enter-btn">Enter my portfolio</a>
+  
+     </div>
      </main>
 
     
