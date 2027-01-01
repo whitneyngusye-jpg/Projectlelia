@@ -1,145 +1,159 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> Personal Portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact | Whitney Ngusye</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Fraunces:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{--lav:#b5a1c9;--plum:#4a1259;--violet:#8a1c9c;--orchid:#b44fd0;--mist:#f4ecf8;--card:#e2cde8;--ink:#2a0a33}
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;display:flex;flex-direction:column;background:var(--mist);color:var(--ink);font-family:'DM Sans',Arial,sans-serif;line-height:1.7}
+h1,.logo,.email{
+  font-family:'Fraunces',Georgia,serif}
 
-    <link rel="stylesheet" href="style.css">
-    <style>
-        h2 {
-            text-align: center;
-            font-size: 30px;
-            color: #ca3f80;
-        }
+header{
+  position:sticky;
+  top:0;
+  z-index:10;
+  background:var(--lav);
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:1rem 5%
+}
+.logo{
+  font-size:1.5rem;
+  font-weight:800;
+  color:var(--plum);
+  text-decoration:none
+}
+nav a{
+  margin-left:1.6rem;
+  font-weight:700;
+  color:var(--violet);
+  text-decoration:none
+}
 
-        form {
-            width: 50%;
-            margin: 0 auto;
-            padding: 20px;
-            border: 1px solid #531145;
-            border-radius: 5px;
-            background-color: #a78da8;
-        }
+nav a:hover,nav a.on{
+  text-decoration: underline;
+  color:var(--plum)
+  
+}
 
-        .terms {
-            display: flex;
-            align-items: center;
-            margin-top: 10px;
-        }
-    </style>
+main{
+  flex:1;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:4rem 5%
+}
+h1{
+  font-size:clamp(2.6rem,7vw,4.4rem);
+  color:var(--plum);
+  line-height:1.1
+}
+.sub{
+  margin-top:.8rem;
+  font-size:1.1rem
+}
+.email{
+  display:inline-block;
+  margin-top:2rem;
+  font-size:clamp(1.2rem,3.5vw,1.9rem);
+  font-weight:600;
+  color:var(--violet);
+  text-decoration:none;
+  border-bottom:3px solid var(--orchid);
+  word-break:break-all
+}
+.email:hover{
+  color:var(--plum)
+}
+.details{
+  margin-top:1.2rem;
+  color:var(--plum);
+  font-size:1.05rem
+}
+.btns{
+  display:flex;
+  flex-wrap:wrap;
+  gap:.8rem;
+  justify-content:center;
+  margin-top:2rem
+}
+.btn{
+  padding:.8rem 2rem;
+  border-radius:2rem;
+  border:2px solid var(--plum);
+  background:var(--plum);
+  color:#fff;
+  font-weight:700;
+  text-decoration:none
+}
+.btn:hover{
+  background:var(--orchid);
+  border-color:var(--orchid)
+}
+.btn.alt{
+  background:transparent;
+  color:var(--plum)
+}
+.btn.alt:hover{
+  background:var(--plum);
+  color:#fff
+}
+.social{
+  margin-top:2rem
+}
+.social a{
+  margin:0 .6rem;
+  color:var(--violet);
+  font-weight:700;
+  text-decoration:none
+}
+.social a:hover{
+  color:var(--plum);
+  text-decoration:underline
+}
+
+footer{
+  background:var(--plum);
+  color:var(--lav);
+  text-align:center;
+  padding:1.2rem 5%;
+  font-size:.9rem
+}
+@media(max-width:560px){nav a{margin-left:1rem}}
+</style>
 </head>
-
 <body>
-    <header>
-        <div class="header-container">
-        <h1 id="site-name">WHITNEY NGUSYE</h1>
+<header>
+  <a class="logo" href="hero.html">Whitney Ngusye</a>
+  <nav><a href="hero.html">Home</a><a href="about.html">About</a><a href="work.html">Work</a><a class="on" href="contact.html">Contact</a></nav>
+</header>
 
-        <nav class="main-link">
+<main>
+  <h1>Got a Project in mind ?</h1>
+  <p class="sub">Tell me what you need. I reply within 24 hours.</p>
 
-            <ul class="nav-menu">
-                <li><a href="index.html">COVER</a></li>
-                <li><a href="home.html">HOME</a></li>
-                <li><a href="about.html">ABOUT</a></li>
-                <li><a href="contact.html">CONTACT</a></li>
+  <a class="email" href="https://mail.google.com/mail/?view=cm&to=whitneytito11@gmail.com" target="_blank" rel="noopener">whitneytito11@gmail.com</a>
+  <p class="details">+254 729 279 376<br>Nairobi, Kenya</p>
 
-        </nav>
-        </div>  
-    </header>
-    <main>
-        <section>
-            <h2> Connect with me</h2>
-            <p>
-            <form action="mailto:whitneytito11@gmail.com" method="post" enctype="text/plain>" <label for="name">Full
-                Name:</label>
-                <input type="text" name="name" id="name" placeholder="Enter your name" required
-                    style="background-color: #f9f9f9; border: 1px solid #cf54cf; ">
-                
+  <div class="btns">
+    <a class="btn" href="https://mail.google.com/mail/?view=cm&amp;to=whitneytito11@gmail.com">Email me</a>
+    <a class="btn alt" href="https://wa.me/254729279376" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
 
-                    <label for="email">Email:</label>
-                    <input type="email" name="email" id="email" placeholder="Enter your email" required
-                        style="background-color: #f9f9f9; border: 1px solid #cf54cf; "><br><br>
-            
-                <p>
+  <p class="social">
+    <a href="https://github.com/whitneyngusye-jpg" target="_blank" rel="noopener">GitHub</a>
+    &middot;
+    <a href="https://www.linkedin.com/in/whitney-tito-67660b34a" target="_blank" rel="noopener">LinkedIn</a>
+  </p>
+</main>
 
-                    <label for="Subject">Choose a subject:</label><br>
-                <select id="Subject"  name= "Subject" placeholder="Select subject"><br>
-                         <option value="general">General Inquiry</option>
-                        <option value="Personal">personal</option>
-                        <option value="feedback">feedback</option>
-                        <option value="Collaboration">Collaboration</option>
-                </p>
-                <p>
-                    <label for="message">Message:</label><br>
-                    <input id="message" name="Message" rows="4" placeholder="write your message here"
-                        style="background-color: #f9f9f9; border: 1px solid #cf54cf; "><br>
-
-                </p>
-
-
-                <p><button type="submit">SEND</button></p>
-                <p><button type="reset">Clear</button></p>
-
-                <p>
-                <div class="terms">
-                    <input type="checkbox" id="terms" name="terms" required>
-                    <label for="terms">I agree to the terms and conditions</label>
-                </div>
-                </p>
-            </form>
-        </section>
-
-        <section>
-            <p>
-            <address>
-
-                <a href="whitneytito11@gmail.com">whitneytito11@gmail.com</a><br>
-                Location: Nairobi,Kenya<br>
-                Phone number:+254729279376
-
-
-            </address>
-            </p>
-        </section>
-
-        <script src="https://unpkg.com/ionicons@5.4.0/dist/ionicons.js"></script>
-        <nav>
-            <div class="Icons">
-                <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
-                <a href="#"><ion-icon name="logo-Twitter"></ion-icon></a>
-                <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
-                <a href="#"><ion-icon name="logo-snapchat"></ion-icon></a>
-                <a href="#"><ion-icon name="logo-google"></ion-icon></a>
-                <a href="#"><ion-icon name="logo-skype"></ion-icon></a>
-            </div>
-        </nav>
-        <footer>
-            <p>&copy; 2026 Whitney. All rights reserved.</p>
-        </footer>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-        </section>
-
-
-    </main>
+<footer>&copy; 2027 Whitney Ngusye. Open for client projects.</footer>
+</body>
+</html>
