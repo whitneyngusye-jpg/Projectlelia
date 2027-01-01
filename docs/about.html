@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>About | Whitney Ngusye</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&family=Fraunces:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{--lav:#b5a1c9;--plum:#4a1259;--violet:#8a1c9c;--orchid:#b44fd0;--mist:#f4ecf8;--card:#e2cde8;--ink:#2a0a33}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+    background:var(--mist);
+    color:var(--ink);
+    font-family:'DM Sans',Arial,sans-serif;
+    line-height:1.7
+}
+h1,h2,h3,.logo{
+    font-family:'Fraunces',Georgia,serif;
+    color:var(--plum);
+    line-height:1.12
+}
+.wrap{
+    max-width:1100px;
+    margin:auto;
+    padding:0 5%
+}
+section{
+    padding:3.5rem 0
+}
+h2{
+    font-size:2rem;
+    margin-bottom:1.5rem
+}
+
+header{
+    position:sticky;
+    top:0;
+    z-index:10;
+    background:var(--lav);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:1rem 5%
+}
+.logo{
+    font-size:1.5rem;
+    font-weight:800;
+    text-decoration:none
+}
+nav a{margin-left:1.6rem;
+    font-weight:700;
+    color:var(--violet);
+    text-decoration:none;
+}
+nav a:hover, nav a.on {
+    
+     color: var(--plum);
+     text-decoration: underline;
+
+}
+
+.top{
+    background:linear-gradient(135deg,#d9cce6,var(--mist) 70%);
+    overflow:hidden
+}
+.top .wrap{
+    display:grid;
+    grid-template-columns:1.2fr 1fr;
+    gap:3rem;
+    align-items:end
+}
+.txt{
+    padding:4rem 0
+}
+.eyebrow{
+    letter-spacing:.2em;
+    font-size:.8rem;
+    font-weight:700;
+    color:var(--orchid)
+}
+.top h1{
+    font-size:clamp(2.2rem,5vw,3.8rem);
+    margin:.5rem 0 1rem
+}
+.chips{
+    display:flex;
+    flex-wrap:wrap;
+    gap:.5rem;
+    margin-top:1.2rem
+}
+.chips span{
+    background:var(--card);
+    color:var(--plum);
+    padding:.3rem 1rem;
+    border-radius:2rem;
+    font-weight:700;
+    font-size:.9rem
+}
+.chips .on{
+    background:var(--plum);
+    color:#fff
+}
+.btn{
+    display:inline-block;
+    margin:1.4rem .6rem 0 0;
+    padding:.8rem 1.8rem;
+    border-radius:2rem;
+    border:2px solid var(--plum);
+    background:var(--plum);
+    color:#fff;
+    font-weight:700;
+    text-decoration:none
+}
+.btn:hover{
+    background:var(--orchid);
+    border-color:var(--orchid)
+}
+.btn.alt{
+    background:transparent;
+    color:var(--plum)
+}
+.btn.alt:hover{
+    background:var(--plum);
+    color:#fff
+}
+
+.arch{
+    position:relative;
+    width:100%;
+    max-width:380px;
+    margin:2rem auto 0
+}
+.arch::before{
+    content:"";
+    position:absolute;
+    top:16px;
+    left:16px;
+    right:-16px;
+    bottom:0;
+    border:4px solid var(--orchid);
+    border-bottom:0;
+    border-radius:999px 999px 0 0
+}
+.photo{
+    position:relative;
+    aspect-ratio:3/4;
+    border-radius:999px 999px 0 0;
+    border:6px solid var(--plum);
+    border-bottom:0;
+    background:var(--card) center/cover;
+    display:grid;
+    place-items:center;
+    font:800 4rem 'Fraunces',serif;
+    color:var(--violet)
+}
+
+img.photo{
+    object-fit:cover;
+    object-position:center top;
+    display:block;
+    width:100%
+}
+
+
+.steps{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:1.5rem;
+    border-top:4px solid var(--violet)
+}
+.steps div{
+    position:relative;
+    padding-top:1.2rem
+}
+.steps div::before{
+    content:"";
+    position:absolute;
+    top:-12px;
+    left:0;
+    width:20px;
+    height:20px;
+    border-radius:50%;
+    background:var(--orchid)
+}
+.steps small{
+    color:var(--violet);
+    font-weight:700
+}
+.steps h3{
+    font-size:1.25rem
+}
+.two{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:3rem
+}
+.skill{
+    display:flex;
+    justify-content:space-between;
+    font-weight:700
+}
+.bar{
+    height:12px;
+    border-radius:6px;
+    background:var(--card);
+    margin:.2rem 0 1.1rem;
+    overflow:hidden
+}
+.bar i{
+    display:block;
+    height:100%;
+    width:0;
+    border-radius:6px;
+    background:linear-gradient(90deg,var(--violet),var(--orchid));
+    transition:width 1.3s ease
+}
+.tools{
+    display:flex;
+    flex-wrap:wrap;
+    gap:.6rem
+}
+.tools span{
+    background:var(--card);
+    color:var(--plum);
+    padding:.4rem 1.2rem;
+    border-radius:2rem;
+    font-weight:700;
+    transition:transform .2s
+}
+.tools span:hover{
+    transform:translateY(-3px);
+    background:var(--lav)
+}
+.beyond{
+    margin-top:2rem;
+    background:var(--card);
+    border-left:6px solid var(--violet);
+    border-radius:1rem;
+    padding:1.3rem 1.5rem
+}
+.beyond h3{
+    margin-bottom:.3rem
+}
+
+.cta{
+    background:linear-gradient(90deg,var(--violet),var(--plum));
+    text-align:center;
+    padding:3.5rem 5%
+}
+.cta h2{
+    color:#fff;
+    margin:0
+}
+.cta .btn{
+    background:#fff;
+    color:var(--plum);
+    border-color:#fff
+}
+footer{
+    background:var(--plum);
+    color:var(--lav);
+    text-align:center;
+    padding: 1.6rem 5%;
+    font-size:.9rem;
+    text-decoration:none;
+}
+footer a{color:#fff;
+    margin:0 .6rem;
+    text-decoration:none;
+}
+footer a:hover{
+    text-decoration: underline;
+}
+
+.js .rev{opacity:0;transform:translateY(24px);transition:.8s}
+.js .rev.show{opacity:1;transform:none}
+@media(max-width:820px){.top .wrap,.two{grid-template-columns:1fr;gap:2rem}.txt{padding:2.5rem 0 0;text-align:center}.chips{justify-content:center}.arch{max-width:280px}nav a{margin-left:1rem}}
+@media(prefers-reduced-motion:reduce){.rev{opacity:1;transform:none;transition:none}.bar i{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="index.html">Whitney Ngusye</a>
+  <nav><a href="index.html">Home</a><a class="on" href="about.html">About</a><a href="work.html">Work</a><a href="contact.html">Contact</a></nav>
+</header>
+
+<div class="top">
+  <div class="wrap">
+    <div class="txt">
+      <p class="eyebrow">ABOUT ME</p>
+      <h1>Hi I'm Whitney! The person behind the screen.</h1>
+      <p>I'm an IT specialist passionate about technology, innovation and digital transformation. I have a strong background in IT support, troubleshooting and network administration and I give businesses and individuals efficient solutions and smooth operations.</p>
+      <div class="chips"><span>Based in Kenya</span><span>Remote or on-site</span><span class="on">Open for projects</span></div>
+      <a class="btn" href="contact.html">Hire me</a><a class="btn alt" href="Projectlelia\HTML\Whitney Tito.pdf.pdf" download>Download CV</a>
+    </div>
+    <div class="arch"><img class="photo" src="image/whitney_first_portrait.png" alt="Portrait of Whitney Ngusye"></div>
+  </div>
+</div>
+
+<div class="wrap">
+  <section class="rev">
+    <h2>Education</h2>
+    <div class="steps">
+      <div><small>2021 &ndash; 2025</small><h3>Degree in Bachelor of Business and Information Technology</h3><p>Kenya College of Accountancy (KCA)</p></div>
+      <div><small>2025</small><h3>Certificate for Customer Service</h3><p>CCI Kenya</p></div>
+      <div><small>2026 &ndash; 2027</small><h3>Certification for Software Engineering</h3><p>Moringa School</p></div>
+      <div><small>2026 &ndash; now</small><h3>Communication Intern</h3><p>Resource Centre for Women and Girls</p></div>
+    </div>
+  </section>
+
+  <section class="two rev">
+    <div>
+      <h2>Skills</h2>
+      <div class="skill"><span>Troubleshooting</span><span>85%</span></div><div class="bar"><i data-w="85" style="width:85%"></i></div>
+      <div class="skill"><span>Network administration</span><span>78%</span></div><div class="bar"><i data-w="78" style="width:78%"></i></div>
+      <div class="skill"><span>HTML, CSS, JavaScript</span><span>65%</span></div><div class="bar"><i data-w="65" style="width:65%"></i></div>
+      <div class="skill"><span>PHP and Git</span><span>60%</span></div><div class="bar"><i data-w="60" style="width:60%"></i></div>
+    </div>
+    <div>
+      <h2>Tools I use</h2>
+      <div class="tools"><span>VS Code</span><span>Git and GitHub</span><span>Windows Server</span><span>Networking</span><span>Help desk tools</span></div>
+      <div class="beyond"><h3>Beyond IT: Whip'd Lelia</h3><p>I also bake and run a cake business. It taught me customer service, planning and attention to detail and I bring that care to every IT project.</p></div>
+    </div>
+  </section>
+</div>
+
+<div class="cta"><h2>Let's work together</h2><a class="btn" href="contact.html">Contact me</a></div>
+
+<footer>
+  <p>&copy; 2027 Whitney Ngusye. Open for client projects.</p>
+  <p><a href="https://github.com/whitneyngusye-jpg" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/whitney-tito-67660b34a" target="_blank" rel="noopener">LinkedIn</a><a href="https://mail.google.com/mail/?view=cm&to=whitneytito11@gmail.com" target="_blank" rel="noopener">Email</a></p>
+</footer>"
+
+<script>
+document.documentElement.classList.add('js');
+const rev=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add('show')),{threshold:.12});
+document.querySelectorAll('.rev').forEach(s=>rev.observe(s));
+</script>
+</body>
+</html>
